@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập Thư viện ảnh tương tác</title>
+    <link rel="stylesheet" href="Kafka.css">
+</head>
+<body onload="initializeGallery()">
+
+    <h1>Thư viện ảnh tương tác về hệ sao mặt trời của tôi</h1>
+    
+    <div id="image">Di chuột qua hình ảnh bên dưới để hiển thị tại đây.</div>
+
+    <div class="gallery-container">
+        <img class="preview" 
+             src="https://e.khoahoc.tv/photos/image/2020/03/23/mat-troi.jpg" 
+             alt="Cảnh hệ sao mặt trời"
+             onmouseover="upDate(this)" 
+             onmouseleave="unDo()"
+             onfocus="upDate(this)" 
+             onblur="unDo()">
+
+        <img class="preview" 
+             src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_F0PhxM39szOH0X8s8uEl0bdvbsHohUouY_Qai9TZKIj6SuS-rZIDH0Q&s=10" 
+             alt="Cánh hành tinh sao thủy là hành tinh gần mặt trời nhất"
+             onmouseover="upDate(this)" 
+             onmouseleave="unDo()"
+             onfocus="upDate(this)" 
+             onblur="unDo()">
+
+        <img class="preview" 
+             src="https://upload.wikimedia.org/wikipedia/commons/0/08/Venus_from_Mariner_10.jpg?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=original" 
+             alt="Hình ảnh sao kim là hành tinh gần mặt trời thứ hai"
+             onmouseover="upDate(this)" 
+             onmouseleave="unDo()"
+             onfocus="upDate(this)" 
+             onblur="unDo()">
+
+        <img class="preview" 
+           src="https://sohanews.sohacdn.com/160588918557773824/2022/8/12/photo-1-16602867684241555309312.jpeg" 
+             alt="Trái đất là hành tinh thứ ba trong hệ mặt trời"
+             onmouseover="upDate(this)" 
+             onmouseleave="unDo()"
+             onfocus="upDate(this)" 
+             onblur="unDo()">
+
+        <img class="preview" 
+             src="https://cdnmedia.baotintuc.vn/2017/07/26/16/32/mattrang%20(2).jpg" 
+             alt="Mặt Trăng là vệ tinh tự nhiên quay quanh Trái Đất"
+             onmouseover="upDate(this)" 
+             onmouseleave="unDo()"
+             onfocus="upDate(this)" 
+             onblur="unDo()">
+
+        <img class="preview" 
+             src="https://media-cdn-v2.laodong.vn/Storage/NewsPortal/2020/7/13/819390/15.jpg" 
+             alt="Hành tinh sao hỏa là hành tinh thứ tư trong hệ mặt trời"
+             onmouseover="upDate(this)" 
+             onmouseleave="unDo()"
+             onfocus="upDate(this)" 
+             onblur="unDo()">
+    </div>
+
+    <script src="FireFly.js"></script>
+</body>
+</html>
